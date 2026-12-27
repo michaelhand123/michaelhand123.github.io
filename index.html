@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Michael Handoyo | Web developer</title>
+<meta name="description" content="Michael Handoyo is an Informatics student at Universitas Multimedia Nusantara who builds websites with React, looking for a web development internship.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d3fd8'/%3E%3Cpath d='M8 23V9l8 9 8-9v14' fill='none' stroke='white' stroke-width='3.4' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="name" href="#main">Michael Handoyo</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#process">Process</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="intro">
+      <h1>I'm Michael, and I build websites with React.</h1>
+      <p>I study Informatics at Universitas Multimedia Nusantara, and I'm looking for a web development internship.</p>
+      <div class="actions">
+        <a class="btn" href="#work">See my work</a>
+        <a class="btn quiet" href="https://github.com/michaelhand123">GitHub profile</a>
+      </div>
+    </div>
+    <div class="stage">
+      <img class="desk" src="images/maxpress-desktop.jpg" width="1600" height="1075" alt="MaXpress Coin Laundry website on a desktop screen">
+      <img class="phone" src="images/maxpress-mobile.jpg" width="780" height="1600" alt="The same website on a phone">
+    </div>
+  </section>
+
+  <section id="work" class="band">
+    <div class="split">
+      <div>
+        <h2>MaXpress Coin Laundry</h2>
+        <p class="lead">A website for a laundry shop in Tangerang, live on Vercel.</p>
+        <p>Laundry prices depend on the service and the weight, so a price list alone leaves customers doing the maths. I built a page that shows every price, works out an estimate, and passes the customer to WhatsApp when they have a question.</p>
+        <ul class="facts">
+          <li><b>Price calculator</b> covering eight services, by weight or by item</li>
+          <li><b>One data list</b> feeds both the price cards and the calculator, so a price only changes in one place</li>
+          <li><b>Phone layout</b> with a WhatsApp button that is always within reach</li>
+        </ul>
+        <p class="stack">Built with React, Vite and plain CSS</p>
+        <div class="actions">
+          <a class="btn" href="https://maxpress-laundry.vercel.app">Visit the site</a>
+          <a class="btn quiet" href="https://github.com/michaelhand123/maxpress-laundry">View the code</a>
+        </div>
+      </div>
+
+      <form class="calc" id="calc">
+        <h3>Try the pricing logic</h3>
+        <p>The same rule the live site uses: weight is charged per started 5 kg.</p>
+        <label for="service">Service</label>
+        <select id="service"></select>
+        <label for="amount" id="amountLabel">Weight in kg</label>
+        <input id="amount" type="number" inputmode="decimal" min="1" step="0.5" value="7">
+        <div class="loads" id="loads" aria-hidden="true"></div>
+        <output id="total" for="service amount"></output>
+        <p id="how"></p>
+      </form>
+    </div>
+  </section>
+
+  <section id="process" class="band tint">
+    <div class="inner">
+      <h2>How the site took shape</h2>
+      <p class="lead">I put a first version up, then kept improving it over the following month.</p>
+      <ol class="steps">
+        <li><time datetime="2026-11-21">21 Nov 2026</time><h3>First version</h3><p>The first MaXpress site goes into the repository.</p></li>
+        <li><time datetime="2026-11-23">23 Nov 2026</time><h3>Photo gallery</h3><p>Photos of the shop and its machines, so customers know what to expect.</p></li>
+        <li><time datetime="2026-12-06">6 Dec 2026</time><h3>Phone fixes</h3><p>A pass on the layout for small screens.</p></li>
+        <li><time datetime="2026-12-21">21 Dec 2026</time><h3>Redesign</h3><p>One consistent colour palette, and clearer turnaround times at the top of the page.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="about" class="band">
+    <div class="split even">
+      <div>
+        <h2>About me</h2>
+        <p class="lead">I also go by Mori.</p>
+        <p>I'm an Informatics student at Universitas Multimedia Nusantara. I work mainly with React, and MaXpress Coin Laundry is my featured project.</p>
+        <!-- EXPERIENCE: add organisations, committees or jobs here once the CV is ready. -->
+      </div>
+      <dl class="skills">
+        <div><dt>Languages</dt><dd>JavaScript, HTML, CSS</dd></div>
+        <div><dt>Framework</dt><dd>React</dd></div>
+        <div><dt>Tools</dt><dd>Git, GitHub, Vite, Vercel</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="contact" class="band end">
+    <h2>Have an internship opening?</h2>
+    <p>I'd be glad to talk about it. Email me at <a href="mailto:morihandoyo05@gmail.com">morihandoyo05@gmail.com</a>.</p>
+    <!-- CONTACT: add a LinkedIn link here. -->
+    <div class="actions"><a class="btn light" href="mailto:morihandoyo05@gmail.com">Email me</a><a class="btn outline" href="https://github.com/michaelhand123">GitHub profile</a></div>
+  </section>
+</main>
+
+<footer><span>© 2026 Michael Handoyo</span><a href="#main">Back to top</a></footer>
+<script src="script.js"></script>
+</body>
+</html>
